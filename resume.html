@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Rahul Jakhar - Resume</title>
+<style>
+  @page {
+    size: Letter;
+    margin: 0;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    color: #1c2b4a;
+    font-size: 9.6pt;
+    line-height: 1.35;
+  }
+  .page {
+    width: 8.5in;
+    height: 11in;
+    display: flex;
+    page-break-after: always;
+    overflow: hidden;
+  }
+  .page:last-child { page-break-after: auto; }
+
+  .sidebar {
+    width: 28%;
+    background: #1b2946;
+    color: #ffffff;
+    padding: 0.4in 0.28in;
+  }
+  .content {
+    width: 72%;
+    padding: 0.4in 0.38in;
+  }
+
+  .name {
+    font-size: 21pt;
+    font-weight: 700;
+    line-height: 1.12;
+    letter-spacing: 0.5px;
+    margin: 0 0 5px 0;
+  }
+  .tagline {
+    color: #aab4cc;
+    font-size: 8.8pt;
+    margin-bottom: 16px;
+  }
+
+  .sb-heading {
+    color: #c99a4b;
+    font-size: 8.3pt;
+    font-weight: 700;
+    letter-spacing: 2.5px;
+    margin: 0 0 6px 0;
+    text-transform: uppercase;
+  }
+  .sb-rule {
+    border: none;
+    border-top: 1px solid #3a4666;
+    margin: 0 0 10px 0;
+  }
+  .sb-block { margin-bottom: 16px; }
+  .sb-block p { margin: 0 0 7px 0; font-size: 8.8pt; }
+  .sb-sub { color: #aab4cc; font-size: 8pt; margin-top: 1px; }
+
+  .edu-item { margin-bottom: 9px; }
+  .edu-item .degree { font-size: 8.9pt; font-weight: 600; margin: 0 0 2px 0; line-height: 1.25; }
+  .edu-item .note { color: #d9c07a; font-size: 7.8pt; font-style: italic; margin-top: 2px; }
+
+  .skills-list p { margin: 0 0 6px 0; font-size: 8.8pt; }
+
+  .content-heading {
+    color: #1b2946;
+    font-size: 10.3pt;
+    font-weight: 700;
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+    margin: 0 0 6px 0;
+  }
+  .gold-rule {
+    border: none;
+    border-top: 2.5px solid #c99a4b;
+    margin: 0 0 12px 0;
+    width: 100%;
+  }
+
+  .profile-text {
+    font-size: 9.6pt;
+    margin-bottom: 14px;
+  }
+
+  .stats-box {
+    background: #f3f5f8;
+    display: flex;
+    justify-content: space-between;
+    padding: 14px 10px;
+    margin-bottom: 18px;
+  }
+  .stat { text-align: center; flex: 1; }
+  .stat .num { color: #c99a4b; font-size: 17pt; font-weight: 700; }
+  .stat .label { color: #5a6478; font-size: 7.6pt; margin-top: 3px; }
+
+  .job { margin-bottom: 13px; }
+  .job-title { font-size: 10.3pt; font-weight: 700; margin: 0 0 1px 0; }
+  .job-meta { font-size: 8.4pt; margin-bottom: 5px; }
+  .job-meta .co { color: #c99a4b; font-weight: 700; }
+  .job-meta .rest { color: #6b7280; }
+  ul.bullets { margin: 0; padding-left: 14px; }
+  ul.bullets li { margin-bottom: 3px; font-size: 9.1pt; }
+  ul.bullets li.new-edit { }
+
+  .section-gap { margin-bottom: 16px; }
+</style>
+</head>
+<body>
+
+<!-- ================= PAGE 1 ================= -->
+<div class="page">
+  <div class="sidebar">
+    <div class="name">RAHUL<br>JAKHAR</div>
+    <div class="tagline">Real Estate · Content · Branding</div>
+
+    <div class="sb-block">
+      <div class="sb-heading">Contact</div>
+      <hr class="sb-rule">
+      <p>+91 98100 40220<br>Rahul.12jakhar@gmail.com<br>Gurugram, India</p>
+    </div>
+
+    <div class="sb-block">
+      <div class="sb-heading">Social</div>
+      <hr class="sb-rule">
+      <p>@rahuljakhar09<span class="sb-sub"><br>47.5K followers · Instagram</span></p>
+      <p>@realtybyrahul<span class="sb-sub"><br>820 followers · Instagram</span></p>
+      <p>@Rahuljakharvlogs<span class="sb-sub"><br>88K subscribers · YouTube</span></p>
+    </div>
+
+    <div class="sb-block">
+      <div class="sb-heading">Equipment</div>
+      <hr class="sb-rule">
+      <p>Sony Alpha 7C II<br>DJI Osmo Pocket 3<br>Drone</p>
+    </div>
+
+    <div class="sb-block">
+      <div class="sb-heading">Education</div>
+      <hr class="sb-rule">
+      <div class="edu-item">
+        <p class="degree">BBA — Manav Rachna International University</p>
+        <p class="sb-sub">Faridabad, India · 2020</p>
+        <p class="note">Studied through final semester; not completed</p>
+      </div>
+      <div class="edu-item">
+        <p class="degree">12th Class — Manav Rachna International School</p>
+        <p class="sb-sub">Faridabad, India</p>
+      </div>
+    </div>
+
+    <div class="sb-block skills-list">
+      <div class="sb-heading">Skills</div>
+      <hr class="sb-rule">
+      <p>Real Estate Sales</p>
+      <p>Property Marketing</p>
+      <p>Lead Generation</p>
+      <p>Short-Form Video</p>
+      <p>YouTube Content</p>
+      <p>Personal Branding</p>
+    </div>
+  </div>
+
+  <div class="content">
+    <div class="section-gap">
+      <div class="content-heading">Profile</div>
+      <hr class="gold-rule">
+      <p class="profile-text">
+        Real estate professional and content creator with a proven ability to build audiences from
+        the ground up. Brings together hands-on property sales experience with a natural instinct
+        for storytelling and personal branding — growing platforms organically to millions of
+        impressions across Instagram and YouTube. Equally at home coordinating a property deal
+        or directing a shoot, and fully self-equipped for high-quality, independent content
+        production.
+      </p>
+      <div class="stats-box">
+        <div class="stat"><div class="num">300K+</div><div class="label">Real Estate Reach</div></div>
+        <div class="stat"><div class="num">1M+</div><div class="label">Lifestyle Reach</div></div>
+        <div class="stat"><div class="num">88K+</div><div class="label">YouTube Subscribers</div></div>
+        <div class="stat"><div class="num">47.7K</div><div class="label">Instagram Followers</div></div>
+      </div>
+    </div>
+
+    <div>
+      <div class="content-heading">Experience</div>
+      <hr class="gold-rule">
+
+      <div class="job">
+        <div class="job-title">Real Estate Consultant</div>
+        <div class="job-meta"><span class="co">Elaris Consulting</span> <span class="rest">· Gurugram · Nov 2025 – Present</span></div>
+        <ul class="bullets">
+          <li>Guided clients through the full buying and selling cycle — site visits, deal discussions, and closing negotiations.</li>
+          <li>Increased project visibility and inquiry volume through targeted digital marketing support.</li>
+          <li>Built lasting client relationships through consistent, personalised follow-up.</li>
+          <li>Amplified brand positioning by pairing deep property knowledge with digital outreach.</li>
+          <li class="new-edit">Delivered ₹9Cr+ in property sales for Elaris Consulting.</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <div class="job-title">Property Development &amp; Sales</div>
+        <div class="job-meta"><span class="co">Family Real Estate Business</span> <span class="rest">· Gurugram · Jan 2020 – Nov 2025</span></div>
+        <ul class="bullets">
+          <li>Supported end-to-end builder floor development — from site coordination to deal closure.</li>
+          <li>Managed client meetings, negotiated terms, and provided closing support across multiple projects.</li>
+          <li>Coordinated with buyers, brokers, and on-site teams throughout project execution.</li>
+          <li>Used social media and direct networking to expand project awareness and promotional reach.</li>
+          <li class="new-edit">Sold ₹12Cr+ worth of builder floors under the Family Business.</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <div class="job-title">Real Estate &amp; Lifestyle Content Creator</div>
+        <div class="job-meta"><span class="co">Independent</span> <span class="rest">· Gurugram · 2020 – Ongoing</span></div>
+        <ul class="bullets">
+          <li>Founded and grew @realtybyrahul — a dedicated real estate Instagram page reaching 300K+.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ================= PAGE 2 ================= -->
+<div class="page">
+  <div class="sidebar">
+    <div class="sb-block skills-list">
+      <p>Negotiation</p>
+      <p>Client Handling</p>
+      <p>Social Media Growth</p>
+      <p>On-Camera Presentation</p>
+    </div>
+  </div>
+
+  <div class="content">
+    <div class="section-gap">
+      <ul class="bullets" style="margin-top: -6px;">
+        <li>Built a luxury lifestyle Instagram presence to 47.7K+ followers and 1M+ organic reach.</li>
+        <li>Grew YouTube channel to 88K+ subscribers with content focused on branding, lifestyle, and visibility.</li>
+        <li>Produced all content independently — planning, shooting, editing reels and vlogs in-house.</li>
+        <li>Developed mobile-first, platform-optimised workflows for consistent, algorithm-friendly output.</li>
+      </ul>
+    </div>
+
+    <div>
+      <div class="content-heading">Key Achievements</div>
+      <hr class="gold-rule">
+      <ul class="bullets">
+        <li>Three-platform organic growth with zero paid followers or promotional spend.</li>
+        <li>Fully self-sufficient content pipeline — owns professional camera, gimbal, and drone.</li>
+        <li>Rare cross-disciplinary profile: real estate expertise + digital branding + audience psychology.</li>
+        <li>Consistently adapted content strategy to evolving platform algorithms across Instagram and YouTube.</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>
